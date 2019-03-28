@@ -28,7 +28,7 @@ https://www.khanacademy.org/
 **Raspberry pie** is like a mini computer.when you attach it to your TV it will have screen to display. you can also program it in python to make led on/off and there a minecrafe in the Raspberry pie too. and also you can program minecraft.
 https://www.raspberrypi.org/
 
-# Arduino % Nodemcu
+# Arduino & Nodemcu
 and **Arduino** that i am learning now. it look like Raspberry pie. but it is not a computer. you can program it with C/C++
 in [Arduino ide](https://www.arduino.cc/en/main/software). you can make a smart car,attach it to bluetooth so you can communicate to the board,can make it display temperture (use dht22/dht11 and sevenseg)all of this up to your program.
 
